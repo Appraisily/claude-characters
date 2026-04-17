@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Characters"
+  short_description: "Workstyle characters for AI workers"
+  default_prompt: "Use $claude-characters to choose or design the right workstyle character for this AI worker."
